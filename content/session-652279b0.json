@@ -1,0 +1,71 @@
+{
+  "title": "Сроки",
+  "checked": "2026-11-21",
+  "checkedSource": "ЛК, навигатор по учебному плану, 1 семестр, «Дата завершения»",
+  "sourceZone": "Europe/Moscow",
+  "sessionStart": "",
+  "sessionEnd": "",
+  "events": [],
+  "attestation": [
+    {
+      "subject": "econ",
+      "form": "Итоговый тест",
+      "source": "ЛК, навигатор по учебному плану, 1 семестр",
+      "required": true
+    },
+    {
+      "subject": "lang",
+      "form": "Итоговый тест",
+      "source": "ЛК, навигатор по учебному плану, 1 семестр",
+      "required": true
+    },
+    {
+      "subject": "hist",
+      "form": "Итоговый тест",
+      "source": "ЛК, навигатор по учебному плану, 1 семестр",
+      "required": true
+    },
+    {
+      "subject": "rus",
+      "form": "Итоговый тест",
+      "source": "ЛК, навигатор по учебному плану, 1 семестр",
+      "required": true
+    },
+    {
+      "subject": "fkis",
+      "form": "Итоговый тест",
+      "source": "ЛК, навигатор по учебному плану, 1 семестр",
+      "required": true
+    },
+    {
+      "subject": "org",
+      "form": "Итоговый тест",
+      "source": "ЛК, навигатор по учебному плану, 1 семестр",
+      "required": true
+    },
+    {
+      "subject": "prav",
+      "form": "Итоговый тест",
+      "source": "ЛК, навигатор по учебному плану, 1 семестр",
+      "required": true
+    },
+    {
+      "subject": "dtb",
+      "form": "Итоговый тест",
+      "source": "ЛК, навигатор по учебному плану, 1 семестр",
+      "required": true
+    },
+    {
+      "subject": "math",
+      "form": "Итоговый тест",
+      "source": "ЛК, навигатор по учебному плану, 1 семестр",
+      "required": true
+    },
+    {
+      "subject": "bi",
+      "form": "Итоговый тест",
+      "source": "ЛК, навигатор по учебному плану, 1 семестр",
+      "required": true
+    }
+  ]
+}

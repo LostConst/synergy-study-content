@@ -1,0 +1,694 @@
+{
+ "format": 1,
+ "contentVersion": 5,
+ "publishedAt": "2026-11-29T12:35:00+03:00",
+ "minAppVersion": 4,
+ "sections": [
+  {
+   "id": "subjects",
+   "title": "Список предметов",
+   "files": [
+    {
+     "path": "subjects.json",
+     "sha256": "00989c0e1c5c664f64c1b4d3fde3f10abf35ac8c709dbfb9a57d5cc0e841d3d9",
+     "size": 13436,
+     "url": "content/subjects-00989c0e.json"
+    }
+   ]
+  },
+  {
+   "id": "lectures/econ",
+   "title": "Конспекты: Экономическая теория",
+   "files": [
+    {
+     "path": "docs/econ-t1.json",
+     "sha256": "0127193cb6e2669a2a59865988935536d5fde2fe08d3c00e8fb7da01a6dbb789",
+     "size": 112105,
+     "url": "content/docs/econ-t1-0127193c.json"
+    },
+    {
+     "path": "docs/econ-t2.json",
+     "sha256": "482bb6532e674aaffb7578ee72bbb42e5012a93d5bca1081acc418e71b6e037b",
+     "size": 96240,
+     "url": "content/docs/econ-t2-482bb653.json"
+    },
+    {
+     "path": "docs/econ-t3.json",
+     "sha256": "9ca6b7afe11de52ca6d7cfccec0e373359b639af1aaa8845029967d1abfdeb8e",
+     "size": 78345,
+     "url": "content/docs/econ-t3-9ca6b7af.json"
+    },
+    {
+     "path": "docs/econ-t4.json",
+     "sha256": "f69ebe3988402c52815b903b291bf384b061d111d2ccf95b0abb468cf910c236",
+     "size": 126858,
+     "url": "content/docs/econ-t4-f69ebe39.json"
+    },
+    {
+     "path": "docs/econ-t5.json",
+     "sha256": "107d8bdd269470b48c54ca2b52fcebc427cd5a648879f30fc7dfc9f29b09fd12",
+     "size": 98588,
+     "url": "content/docs/econ-t5-107d8bdd.json"
+    },
+    {
+     "path": "docs/econ-t6.json",
+     "sha256": "759c2dc41a269d4a05841b6c6839220a8dc48c8ed6b1f5677eb7dc07de0c5e9e",
+     "size": 108639,
+     "url": "content/docs/econ-t6-759c2dc4.json"
+    },
+    {
+     "path": "docs/econ-t7.json",
+     "sha256": "90446be970dd541dd7da6f52abf19a34804b4e5e7f6182ac1781920509bf58d5",
+     "size": 82527,
+     "url": "content/docs/econ-t7-90446be9.json"
+    },
+    {
+     "path": "docs/econ-t8.json",
+     "sha256": "51e227eae8a7c89cb22daac47579a266d1928a4c61100f2e97af3d2e5161555a",
+     "size": 122282,
+     "url": "content/docs/econ-t8-51e227ea.json"
+    },
+    {
+     "path": "docs/econ-t9.json",
+     "sha256": "b4d51571b0b3f10227c3cdd13690bc08dbafeb307a4082f85bacb9da2a98a850",
+     "size": 106581,
+     "url": "content/docs/econ-t9-b4d51571.json"
+    }
+   ]
+  },
+  {
+   "id": "images/econ",
+   "title": "Рисунки: Экономическая теория",
+   "files": [
+    {
+     "path": "img/econ-t1-1.webp",
+     "sha256": "e1818254e834eb0c4cbd48346296e86a19621bb6224595f31e24308be903803d",
+     "size": 21274,
+     "url": "content/img/econ-t1-1-e1818254.webp"
+    },
+    {
+     "path": "img/econ-t1-2.webp",
+     "sha256": "be020fced83f5652407b6aa888255011a81fdc280b04af238400d22fbdb15032",
+     "size": 29230,
+     "url": "content/img/econ-t1-2-be020fce.webp"
+    },
+    {
+     "path": "img/econ-t1-3.webp",
+     "sha256": "d6d07a4fd5b8bc35caa14ae520e17c4149c72a519ac05341ecdc752862b254f5",
+     "size": 45054,
+     "url": "content/img/econ-t1-3-d6d07a4f.webp"
+    },
+    {
+     "path": "img/econ-t1-4.webp",
+     "sha256": "6ba16c8cc5d19d85dc63f8ef82469b2dc4c8a4146c02fe13541167c6a16243d5",
+     "size": 39686,
+     "url": "content/img/econ-t1-4-6ba16c8c.webp"
+    },
+    {
+     "path": "img/econ-t2-1.webp",
+     "sha256": "cf61c11f107617d32e063b83aee076ab5b7fc8da67cc0ec70a33a92fb9c2fb5b",
+     "size": 26276,
+     "url": "content/img/econ-t2-1-cf61c11f.webp"
+    },
+    {
+     "path": "img/econ-t2-2.webp",
+     "sha256": "bc2dc6701271b187a5ebdde14f88ef6545484cc7c96fedbd4a143e41a5bd4aaf",
+     "size": 31726,
+     "url": "content/img/econ-t2-2-bc2dc670.webp"
+    },
+    {
+     "path": "img/econ-t2-3.webp",
+     "sha256": "a9b75c9eaf307f96a632eccd8ddd70ea16d5dff4cf027173490b2f1d4b45bfb7",
+     "size": 27684,
+     "url": "content/img/econ-t2-3-a9b75c9e.webp"
+    },
+    {
+     "path": "img/econ-t2-4.webp",
+     "sha256": "f4e910cf9a5da96a979add819ba1d13be8738acf6bc291505c3acbf2aa9f9bce",
+     "size": 33826,
+     "url": "content/img/econ-t2-4-f4e910cf.webp"
+    },
+    {
+     "path": "img/econ-t2-5.webp",
+     "sha256": "603204487f11b8b3eb396e5b385dc1ec49d20ee422480f84aaefd5c0a201de0b",
+     "size": 29804,
+     "url": "content/img/econ-t2-5-60320448.webp"
+    },
+    {
+     "path": "img/econ-t2-6.webp",
+     "sha256": "169fc47add836079e36920a8c8d1253a3954dc2f7895ee25cff1dfc6c5908708",
+     "size": 17848,
+     "url": "content/img/econ-t2-6-169fc47a.webp"
+    },
+    {
+     "path": "img/econ-t3-1.webp",
+     "sha256": "d3645ba715ae68c01712c97356a4284cabf82a610fc6fc1a6da72848823324d7",
+     "size": 28824,
+     "url": "content/img/econ-t3-1-d3645ba7.webp"
+    },
+    {
+     "path": "img/econ-t3-10.webp",
+     "sha256": "d744eeccd6c4afa848dd69b9d4173be5ee107e1e860356a8240a119c4266a4c3",
+     "size": 9922,
+     "url": "content/img/econ-t3-10-d744eecc.webp"
+    },
+    {
+     "path": "img/econ-t3-2.webp",
+     "sha256": "3e4e820d6e1e93db72992809132c62bfd37e74ce7b177ea0c98da6192a673bb7",
+     "size": 8638,
+     "url": "content/img/econ-t3-2-3e4e820d.webp"
+    },
+    {
+     "path": "img/econ-t3-3.webp",
+     "sha256": "06663a5181bd9925b56ba9cfb3de45241db7f05c370bf11ec57448297c61af1a",
+     "size": 16472,
+     "url": "content/img/econ-t3-3-06663a51.webp"
+    },
+    {
+     "path": "img/econ-t3-4.webp",
+     "sha256": "ca0d9b54cf2b252fc77bcecbbe9c541ae287230e171523bf0caa02612eb08915",
+     "size": 5624,
+     "url": "content/img/econ-t3-4-ca0d9b54.webp"
+    },
+    {
+     "path": "img/econ-t3-5.webp",
+     "sha256": "02011b94056f2b298cf1e3669e6b9271da130003d6cce8d3b803b425f24f298a",
+     "size": 4522,
+     "url": "content/img/econ-t3-5-02011b94.webp"
+    },
+    {
+     "path": "img/econ-t3-6.webp",
+     "sha256": "915ce53e71366ff94553edbaa1c6d5f92cb2e424be8442f99986f51d56bf2cb3",
+     "size": 6740,
+     "url": "content/img/econ-t3-6-915ce53e.webp"
+    },
+    {
+     "path": "img/econ-t3-7.webp",
+     "sha256": "8996f97eaafaa17ab7405b3d7a7c180d7a35fe4dbe9bb6152bb7a796e19eb3b2",
+     "size": 6752,
+     "url": "content/img/econ-t3-7-8996f97e.webp"
+    },
+    {
+     "path": "img/econ-t3-8.webp",
+     "sha256": "ce78c34656b4b2b428a0902d00028b6339428416929bbbbbffcb7029aa92129c",
+     "size": 15402,
+     "url": "content/img/econ-t3-8-ce78c346.webp"
+    },
+    {
+     "path": "img/econ-t3-9.webp",
+     "sha256": "49b02e809ce6873e4a5725e174c44da2f13a7d6d31149f5bcdd6726f27b61053",
+     "size": 14846,
+     "url": "content/img/econ-t3-9-49b02e80.webp"
+    },
+    {
+     "path": "img/econ-t4-1.webp",
+     "sha256": "fa1a2f743dcbf39fa2c02398ebe8ead992ec6e4d1edd08e5296079ee53f40c0d",
+     "size": 6054,
+     "url": "content/img/econ-t4-1-fa1a2f74.webp"
+    },
+    {
+     "path": "img/econ-t4-2.webp",
+     "sha256": "a171a4a490c87e355993860c08e58b25d5690b361da4bc3b8394ce52d418cc43",
+     "size": 19590,
+     "url": "content/img/econ-t4-2-a171a4a4.webp"
+    },
+    {
+     "path": "img/econ-t5-1.webp",
+     "sha256": "7755597df66b70ce22157da8dc967e1c4880114c1943b385ecea0ab9ebf49f71",
+     "size": 16110,
+     "url": "content/img/econ-t5-1-7755597d.webp"
+    },
+    {
+     "path": "img/econ-t5-10.webp",
+     "sha256": "931e581067e7815478f80e777fb1fc9baab0ed74fa66b64ca5ac7ede91965528",
+     "size": 42306,
+     "url": "content/img/econ-t5-10-931e5810.webp"
+    },
+    {
+     "path": "img/econ-t5-11.webp",
+     "sha256": "1fd857a3316e6caf4906ebbd2da37868d5922a7bdca328eb2da9f38ad49c1c08",
+     "size": 33994,
+     "url": "content/img/econ-t5-11-1fd857a3.webp"
+    },
+    {
+     "path": "img/econ-t5-12.webp",
+     "sha256": "5edb7da282bf9bcf81490cf6232fc6e1feb7441546750c2f92a050ce8dee2cee",
+     "size": 18744,
+     "url": "content/img/econ-t5-12-5edb7da2.webp"
+    },
+    {
+     "path": "img/econ-t5-13.webp",
+     "sha256": "10e8013e75b469dad0fbace829fc512015c26fdcddf952fe79ebf34dae600c0d",
+     "size": 44502,
+     "url": "content/img/econ-t5-13-10e8013e.webp"
+    },
+    {
+     "path": "img/econ-t5-14.webp",
+     "sha256": "320e2c4f20d7c21428639888715dec98244a1c04ac862832ae8c5b95a872aebc",
+     "size": 6902,
+     "url": "content/img/econ-t5-14-320e2c4f.webp"
+    },
+    {
+     "path": "img/econ-t5-15.webp",
+     "sha256": "7cb51258c52a2972b7daee2cd1437ccfb0d04011af72495e24532253760d8c2a",
+     "size": 14634,
+     "url": "content/img/econ-t5-15-7cb51258.webp"
+    },
+    {
+     "path": "img/econ-t5-2.webp",
+     "sha256": "4a0e39b2024580d831cd3428e36054e82c5b833d479964121a8012781e69caf6",
+     "size": 48036,
+     "url": "content/img/econ-t5-2-4a0e39b2.webp"
+    },
+    {
+     "path": "img/econ-t5-3.webp",
+     "sha256": "7e8e41e0096a81197b2b86f9e9ce54da500cd3a24af9200e4b467883b7829dd8",
+     "size": 7948,
+     "url": "content/img/econ-t5-3-7e8e41e0.webp"
+    },
+    {
+     "path": "img/econ-t5-4.webp",
+     "sha256": "2e870feb94ead441984f8ad4df9b2c386417d2db039e095507e57b1f4f762767",
+     "size": 12966,
+     "url": "content/img/econ-t5-4-2e870feb.webp"
+    },
+    {
+     "path": "img/econ-t5-5.webp",
+     "sha256": "545ca89d9d19bd82686cb6047b72458df1313e84f5ed2ff7b8605b1f6780a79c",
+     "size": 22308,
+     "url": "content/img/econ-t5-5-545ca89d.webp"
+    },
+    {
+     "path": "img/econ-t5-6.webp",
+     "sha256": "450272dfb93fc008868e00dc3624c50bf2458d0071494f97b873f8e4a3da2ddc",
+     "size": 13592,
+     "url": "content/img/econ-t5-6-450272df.webp"
+    },
+    {
+     "path": "img/econ-t5-7.webp",
+     "sha256": "f3c692537d83087aa3fef37e429bf69295f9df9feb19046ccd3330c36771a8ed",
+     "size": 31566,
+     "url": "content/img/econ-t5-7-f3c69253.webp"
+    },
+    {
+     "path": "img/econ-t5-8.webp",
+     "sha256": "c5e609196652a1e2b9a043b201f018d8dac665071ced17d66bbe6f84781b20ea",
+     "size": 9612,
+     "url": "content/img/econ-t5-8-c5e60919.webp"
+    },
+    {
+     "path": "img/econ-t5-9.webp",
+     "sha256": "210fdd7fc664992216e242732d3e31fdafe7cd653ef82d98ce754ae577d4245b",
+     "size": 16716,
+     "url": "content/img/econ-t5-9-210fdd7f.webp"
+    },
+    {
+     "path": "img/econ-t6-1.webp",
+     "sha256": "3b1afdefe8d0bdcdd37d424af286f103a2982339571a23e2d72dd2f937d4aa18",
+     "size": 19250,
+     "url": "content/img/econ-t6-1-3b1afdef.webp"
+    },
+    {
+     "path": "img/econ-t6-2.webp",
+     "sha256": "10e3cabaf173f544ca89d14008305dc547e4b2cea2aa15ee539b6ca55758f93d",
+     "size": 24414,
+     "url": "content/img/econ-t6-2-10e3caba.webp"
+    },
+    {
+     "path": "img/econ-t7-1.webp",
+     "sha256": "a3160c5ef65466b91a4c8f3ccd3870714091624a122b412d44a5d5feae1ded0e",
+     "size": 10112,
+     "url": "content/img/econ-t7-1-a3160c5e.webp"
+    },
+    {
+     "path": "img/econ-t8-1.webp",
+     "sha256": "e408b79893d361b31bee361254303928d42dd32f75d04d24691b72d3df263e20",
+     "size": 9888,
+     "url": "content/img/econ-t8-1-e408b798.webp"
+    },
+    {
+     "path": "img/econ-t8-2.webp",
+     "sha256": "aad6ad257e8e3141e439ff431c69faa8eeace1469fba0ca9633a69575d508931",
+     "size": 18152,
+     "url": "content/img/econ-t8-2-aad6ad25.webp"
+    },
+    {
+     "path": "img/econ-t9-1.webp",
+     "sha256": "235d3e756769cdb12bc177465080e4274f8532f4802fe62a241bd43d8e336395",
+     "size": 11724,
+     "url": "content/img/econ-t9-1-235d3e75.webp"
+    }
+   ]
+  },
+  {
+   "id": "lectures/lang",
+   "title": "Конспекты: Иностранный язык",
+   "files": [
+    {
+     "path": "docs/lang-t1.json",
+     "sha256": "69f3fa1f99c71599e2b4e2405853ff26350318ebb12784e8d70fc5995d05ac34",
+     "size": 23154,
+     "url": "content/docs/lang-t1-69f3fa1f.json"
+    },
+    {
+     "path": "docs/lang-t2.json",
+     "sha256": "81913b9b3fcad10f423d81715a57817b39253701bdf639ce959c0ff234f3a432",
+     "size": 21313,
+     "url": "content/docs/lang-t2-81913b9b.json"
+    },
+    {
+     "path": "docs/lang-t3.json",
+     "sha256": "a50cee884e400abf7f244191ef5904d05a400a7fa9362bcde800726cf301667a",
+     "size": 19933,
+     "url": "content/docs/lang-t3-a50cee88.json"
+    },
+    {
+     "path": "docs/lang-t4.json",
+     "sha256": "aed5e5d27bd33d2c905ac9f7d0ad74079174bd4953a0aa62604d8ed77540e950",
+     "size": 21723,
+     "url": "content/docs/lang-t4-aed5e5d2.json"
+    },
+    {
+     "path": "docs/lang-t5.json",
+     "sha256": "875b2f4dafc29254a2cd86eb707e845fc9f1a519446effda3ef2b6974e796074",
+     "size": 21588,
+     "url": "content/docs/lang-t5-875b2f4d.json"
+    },
+    {
+     "path": "docs/lang-t6.json",
+     "sha256": "16956fc1e6ca723067acfb4a761857b4567621d8b64e9344ad3d23d7baf189fe",
+     "size": 25179,
+     "url": "content/docs/lang-t6-16956fc1.json"
+    },
+    {
+     "path": "docs/lang-t7.json",
+     "sha256": "0dbc7f892d10968f04b6574bb600874b807601684c4ec7f34efec1eb549bb163",
+     "size": 27151,
+     "url": "content/docs/lang-t7-0dbc7f89.json"
+    }
+   ]
+  },
+  {
+   "id": "lectures/hist",
+   "title": "Конспекты: История России",
+   "files": [
+    {
+     "path": "docs/hist-t1.json",
+     "sha256": "bae3d55535138f393c316a350745ae0969574364d189393ef7c9e979e79d51f4",
+     "size": 29711,
+     "url": "content/docs/hist-t1-bae3d555.json"
+    },
+    {
+     "path": "docs/hist-t2.json",
+     "sha256": "a4381850d3d4aab5e446286df91ed258731ca7472cbefda68e759604957c4a6a",
+     "size": 53113,
+     "url": "content/docs/hist-t2-a4381850.json"
+    },
+    {
+     "path": "docs/hist-t3.json",
+     "sha256": "b3fe98d43aa2656464cead8a90ed17b1291389c4321a2078d87cb51129af3bc5",
+     "size": 46652,
+     "url": "content/docs/hist-t3-b3fe98d4.json"
+    },
+    {
+     "path": "docs/hist-t4.json",
+     "sha256": "7e49233dd20459b8765872f9caaede5330e832bd38c03c1f334e356dee30c9a9",
+     "size": 59219,
+     "url": "content/docs/hist-t4-7e49233d.json"
+    },
+    {
+     "path": "docs/hist-t5.json",
+     "sha256": "1c1ff4cf534aec40affcb912e5250cb856a24bc06cab49d387a9cd2fd492f025",
+     "size": 106018,
+     "url": "content/docs/hist-t5-1c1ff4cf.json"
+    },
+    {
+     "path": "docs/hist-t6.json",
+     "sha256": "c6e95b2efa8e26dc7c275a05a1b23dab751af049aa2c9b02c9b60305fc74afe5",
+     "size": 88552,
+     "url": "content/docs/hist-t6-c6e95b2e.json"
+    },
+    {
+     "path": "docs/hist-t7.json",
+     "sha256": "bcffcbc87711a78fcdbed002a4cc8ff5bd7073ba7ac4678efa10d272de72fe22",
+     "size": 82826,
+     "url": "content/docs/hist-t7-bcffcbc8.json"
+    }
+   ]
+  },
+  {
+   "id": "lectures/rus",
+   "title": "Конспекты: Русский язык и культура речи",
+   "files": [
+    {
+     "path": "docs/rus-t1.json",
+     "sha256": "d286c203cb11b4803d93c4fee25846d22555eb6421233db19f731239e30d11ac",
+     "size": 42757,
+     "url": "content/docs/rus-t1-d286c203.json"
+    },
+    {
+     "path": "docs/rus-t2.json",
+     "sha256": "025f3385f2cf6298c98205b8b597320f4bc190acb8655d88cd60db555fa3b727",
+     "size": 47081,
+     "url": "content/docs/rus-t2-025f3385.json"
+    },
+    {
+     "path": "docs/rus-t3.json",
+     "sha256": "a38d5667fd7110034a8366191c58128e3b222e3f46f547419ec324cc6b530627",
+     "size": 66177,
+     "url": "content/docs/rus-t3-a38d5667.json"
+    },
+    {
+     "path": "docs/rus-t4.json",
+     "sha256": "7595a0791337f6b9226545a2dff0a0b239922d92146828a60843e365709faed5",
+     "size": 53874,
+     "url": "content/docs/rus-t4-7595a079.json"
+    },
+    {
+     "path": "docs/rus-t5.json",
+     "sha256": "f57dcc0ca0b11d86995e4f6a49b14d252ca3d2ce4ed5d1a3ad5d95888d55df95",
+     "size": 43730,
+     "url": "content/docs/rus-t5-f57dcc0c.json"
+    },
+    {
+     "path": "docs/rus-t6.json",
+     "sha256": "da7452137dba57dc494099c82afb941e839c0b10cc60411dfc12ee2ea802779f",
+     "size": 44381,
+     "url": "content/docs/rus-t6-da745213.json"
+    },
+    {
+     "path": "docs/rus-t7.json",
+     "sha256": "b3942131cd1a653ab59b2240204c556b9fae24c2ad5ef8e7cf70e83ddc9e4f62",
+     "size": 52724,
+     "url": "content/docs/rus-t7-b3942131.json"
+    }
+   ]
+  },
+  {
+   "id": "lectures/fkis",
+   "title": "Конспекты: Физическая культура и спорт",
+   "files": [
+    {
+     "path": "docs/fkis-t1.json",
+     "sha256": "596f07abb734cf92830f79278f719229ea09ed4aa80d5301bb8baee069ae5247",
+     "size": 109555,
+     "url": "content/docs/fkis-t1-596f07ab.json"
+    },
+    {
+     "path": "docs/fkis-t2.json",
+     "sha256": "4d5b0d99b98f49fcc01b699a57ba36eca80d630c003f0689f4148ee9ac9e605c",
+     "size": 85030,
+     "url": "content/docs/fkis-t2-4d5b0d99.json"
+    },
+    {
+     "path": "docs/fkis-t3.json",
+     "sha256": "f7380f9c84f9d0152c700ab7c7437a3ee1af213e510805521db824cedf5a78c2",
+     "size": 66273,
+     "url": "content/docs/fkis-t3-f7380f9c.json"
+    },
+    {
+     "path": "docs/fkis-t4.json",
+     "sha256": "34680c5be329f6b4df8741d46ee4acc52cd9547b52c43b65f7db9f3ae13c4ba2",
+     "size": 75736,
+     "url": "content/docs/fkis-t4-34680c5b.json"
+    },
+    {
+     "path": "docs/fkis-zakl.json",
+     "sha256": "72a0ee9e4d80bab7387a67a4d4d51ffdda7a6af7a72cd20afb31bb812a271027",
+     "size": 6147,
+     "url": "content/docs/fkis-zakl-72a0ee9e.json"
+    }
+   ]
+  },
+  {
+   "id": "lectures/org",
+   "title": "Конспекты: Основы российской государственности",
+   "files": [
+    {
+     "path": "docs/org-t1.json",
+     "sha256": "1b0ea3f6b6193feae6cbff5916255a2f52297e42b3fcf0b560efe14063e1ae3f",
+     "size": 115978,
+     "url": "content/docs/org-t1-1b0ea3f6.json"
+    },
+    {
+     "path": "docs/org-t2.json",
+     "sha256": "5fa3f6579b8694b405113e7a8f3b0394137561b3e19518e2345e43ee97e651d4",
+     "size": 123614,
+     "url": "content/docs/org-t2-5fa3f657.json"
+    },
+    {
+     "path": "docs/org-t3.json",
+     "sha256": "57c514e4f9564beb2d5e688d6fae11f0c0d2d6f1b424254b9523a03481ad7f41",
+     "size": 97940,
+     "url": "content/docs/org-t3-57c514e4.json"
+    },
+    {
+     "path": "docs/org-t4.json",
+     "sha256": "6cec3e40353f88e812caf810f3ca3322ae14e29d7727b14334827cc550e5cbf8",
+     "size": 136475,
+     "url": "content/docs/org-t4-6cec3e40.json"
+    },
+    {
+     "path": "docs/org-t5.json",
+     "sha256": "e16299776e1560a759b276e1f7c28c625db2969b946cf9f737ee9c4ab1fd2f8e",
+     "size": 154730,
+     "url": "content/docs/org-t5-e1629977.json"
+    },
+    {
+     "path": "docs/org-zakl.json",
+     "sha256": "1633c8ef1567954afee9c297156296df34d083bd7f4f3357c80967567a95da6f",
+     "size": 2098,
+     "url": "content/docs/org-zakl-1633c8ef.json"
+    }
+   ]
+  },
+  {
+   "id": "lectures/prav",
+   "title": "Конспекты: Правоведение",
+   "files": [
+    {
+     "path": "docs/prav-t1.json",
+     "sha256": "66596e5b5bf39fd66f62c23556a55b2dd1264a1df2b42737414eaecf59728418",
+     "size": 137575,
+     "url": "content/docs/prav-t1-66596e5b.json"
+    },
+    {
+     "path": "docs/prav-t2.json",
+     "sha256": "53c755b72927af08a75d503868c3ae82504ff4a1aa810f9e54087e344f942f5d",
+     "size": 138908,
+     "url": "content/docs/prav-t2-53c755b7.json"
+    },
+    {
+     "path": "docs/prav-t3.json",
+     "sha256": "ab863d3a6f586d54ff8873cbbcf26db8d50bddabe1ccb9e2939fca27ed25ad11",
+     "size": 135093,
+     "url": "content/docs/prav-t3-ab863d3a.json"
+    },
+    {
+     "path": "docs/prav-t4.json",
+     "sha256": "43b0a0e1d214055365ac11bc9fc0251782ffab678053eb231cee443f6370b45a",
+     "size": 163815,
+     "url": "content/docs/prav-t4-43b0a0e1.json"
+    },
+    {
+     "path": "docs/prav-t5.json",
+     "sha256": "6d1b7910b3a275d6b16c8473ddb04222ad205719c45352370d9ce7a43dc6c6ec",
+     "size": 152685,
+     "url": "content/docs/prav-t5-6d1b7910.json"
+    },
+    {
+     "path": "docs/prav-t6.json",
+     "sha256": "b81999a05afbe46aa28212ddd58aa192cc9c4626530b742c81f45c237149aaab",
+     "size": 165780,
+     "url": "content/docs/prav-t6-b81999a0.json"
+    },
+    {
+     "path": "docs/prav-t7.json",
+     "sha256": "990a0b5a19db92b632d0ba035b1dd81e4d192e25a1e8e2b465355896feec74b5",
+     "size": 139522,
+     "url": "content/docs/prav-t7-990a0b5a.json"
+    },
+    {
+     "path": "docs/prav-t8.json",
+     "sha256": "1c618239302374b0e5b950811dcf7810224e657e257f2f39efba5275a21cdd2e",
+     "size": 166478,
+     "url": "content/docs/prav-t8-1c618239.json"
+    },
+    {
+     "path": "docs/prav-t9.json",
+     "sha256": "8c88c624e78485f1a996960845e473aa77c2c4e7e17a1a1afaf6223f76f4d06a",
+     "size": 153678,
+     "url": "content/docs/prav-t9-8c88c624.json"
+    },
+    {
+     "path": "docs/prav-t10.json",
+     "sha256": "7a2142233697a4c4e04a637a2f76db48fde59b1d7ba7055b8f74d15bc38fb593",
+     "size": 146987,
+     "url": "content/docs/prav-t10-7a214223.json"
+    },
+    {
+     "path": "docs/prav-zakl.json",
+     "sha256": "a03167b3054c248fb1bb359373568bff5157ad4a8d85b196b87d7286f00ed860",
+     "size": 1837,
+     "url": "content/docs/prav-zakl-a03167b3.json"
+    }
+   ]
+  },
+  {
+   "id": "cards",
+   "title": "Карточки",
+   "files": [
+    {
+     "path": "cards.json",
+     "sha256": "fd8599eda4ec5f996de6ef6d118755bc7c73b0e4512ad87852871aeeb9faca58",
+     "size": 599797,
+     "url": "content/cards-fd8599ed.json"
+    }
+   ]
+  },
+  {
+   "id": "cases",
+   "title": "Тесты",
+   "files": [
+    {
+     "path": "cases.json",
+     "sha256": "2fbe4dfa90096f1438cd92a9be3b16325628d7e3d0bbc3bb80015bb716d300ba",
+     "size": 1015813,
+     "url": "content/cases-2fbe4dfa.json"
+    }
+   ]
+  },
+  {
+   "id": "session",
+   "title": "Формы контроля",
+   "files": [
+    {
+     "path": "session.json",
+     "sha256": "652279b0d677ceacb2de291bf4719578345c2bb200f137f1b32380d7d44da300",
+     "size": 2287,
+     "url": "content/session-652279b0.json"
+    }
+   ]
+  },
+  {
+   "id": "deadlines",
+   "title": "Сроки",
+   "files": [
+    {
+     "path": "deadlines.json",
+     "sha256": "0eee91e5eb7d17c9bd43f132952c75ed22f8b00b98e6816f071cc7e2d19a9259",
+     "size": 6030,
+     "url": "content/deadlines-0eee91e5.json"
+    }
+   ]
+  }
+ ],
+ "app": {
+  "versionCode": 5,
+  "versionName": "0.5",
+  "url": "https://github.com/LostConst/synergy-study-content/releases/download/app-v0.5/ucheba-synergy-0.5-release.apk",
+  "sha256": "8bd8623212de8e16730391f1bfe2fd63c79d1867c2d1cd063f1a21757903f799",
+  "size": 56007578,
+  "minVersionCode": 1
+ }
+}

@@ -1,0 +1,9 @@
+*.key
+*.jks
+*.p12
+*.pem
+*keystore*
+personal-progress.json
+review-progress.json
+content-ed25519.key
+.DS_Store
