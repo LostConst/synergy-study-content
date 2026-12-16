@@ -1,7 +1,7 @@
 {
  "format": 1,
- "contentVersion": 5,
- "publishedAt": "2026-11-29T12:35:00+03:00",
+ "contentVersion": 6,
+ "publishedAt": "<ДАТА ПУБЛИКАЦИИ>",
  "minAppVersion": 4,
  "sections": [
   {
@@ -10,9 +10,9 @@
    "files": [
     {
      "path": "subjects.json",
-     "sha256": "00989c0e1c5c664f64c1b4d3fde3f10abf35ac8c709dbfb9a57d5cc0e841d3d9",
-     "size": 13436,
-     "url": "content/subjects-00989c0e.json"
+     "sha256": "9c64db4f86ec09cdcd34d8b2c2ee5f491bb13d620c9407c7e638ce6ded8e5720",
+     "size": 17063,
+     "url": "content/subjects-9c64db4f.json"
     }
    ]
   },
@@ -631,6 +631,702 @@
      "sha256": "a03167b3054c248fb1bb359373568bff5157ad4a8d85b196b87d7286f00ed860",
      "size": 1837,
      "url": "content/docs/prav-zakl-a03167b3.json"
+    }
+   ]
+  },
+  {
+   "id": "lectures/dtb",
+   "title": "Конспекты: Основы цифровой трансформации бизнеса",
+   "files": [
+    {
+     "path": "docs/dtb-t1.json",
+     "sha256": "4a1e0519c8a17d3d722964190795288c21be832c645f46f6fa075cf5b1b63fdb",
+     "size": 109132,
+     "url": "content/docs/dtb-t1-4a1e0519.json"
+    },
+    {
+     "path": "docs/dtb-t2.json",
+     "sha256": "5ab34941ab975daa79eba65cc41b7988713943e6a21c6a6272a5e780d039fcf9",
+     "size": 87455,
+     "url": "content/docs/dtb-t2-5ab34941.json"
+    },
+    {
+     "path": "docs/dtb-t3.json",
+     "sha256": "fe760dbf06fa3170c3c668c826e42abdcf6a429f09759dc01bf832eabca76210",
+     "size": 88600,
+     "url": "content/docs/dtb-t3-fe760dbf.json"
+    },
+    {
+     "path": "docs/dtb-pres1.json",
+     "sha256": "f10918c6bf67851be7de65becfd714b0027f5c9b474fe7d481b1dfa6affb09da",
+     "size": 2951,
+     "url": "content/docs/dtb-pres1-f10918c6.json"
+    },
+    {
+     "path": "docs/dtb-pres2.json",
+     "sha256": "577c7a8894fa6a137595049688414c2b83cb0e6c253b7a42ed27f7984e580d2a",
+     "size": 3156,
+     "url": "content/docs/dtb-pres2-577c7a88.json"
+    },
+    {
+     "path": "docs/dtb-pres3.json",
+     "sha256": "8a503be3873b4b285e03fa912ba9b2cbb6804e261adbbb04d28ccd3dde3f27d4",
+     "size": 4413,
+     "url": "content/docs/dtb-pres3-8a503be3.json"
+    },
+    {
+     "path": "docs/dtb-v1.json",
+     "sha256": "bacf82df523be85117a64e42d8e37b14401283ed24f92f42aaee8b8aefddda2d",
+     "size": 119497,
+     "url": "content/docs/dtb-v1-bacf82df.json"
+    },
+    {
+     "path": "docs/dtb-v2-1.json",
+     "sha256": "0d594dfb638ba6daa60d82a1c4dbd02d83d78415ae2dadfbdfc77546eb7b169e",
+     "size": 69170,
+     "url": "content/docs/dtb-v2-1-0d594dfb.json"
+    },
+    {
+     "path": "docs/dtb-v2-2.json",
+     "sha256": "0cc333e09d00aacf5b4ad642b626ec94514ea959dad28a6524c0cfb0043f1848",
+     "size": 46089,
+     "url": "content/docs/dtb-v2-2-0cc333e0.json"
+    },
+    {
+     "path": "docs/dtb-v3-1.json",
+     "sha256": "24d6b525887420bfdc0e5d055c0a453935a3541863bff9e2b89fbe054cb8908a",
+     "size": 37772,
+     "url": "content/docs/dtb-v3-1-24d6b525.json"
+    },
+    {
+     "path": "docs/dtb-v3-2.json",
+     "sha256": "bc81fbb567201395954ab0f3babb9be7dacfd463652ab1e06546e1e21cc85e0e",
+     "size": 15197,
+     "url": "content/docs/dtb-v3-2-bc81fbb5.json"
+    },
+    {
+     "path": "docs/dtb-v3-3.json",
+     "sha256": "c6fe93602393f6709a3ea5ddf14faf99f97110377c28c9e6df6aaa96e40b3b1d",
+     "size": 44466,
+     "url": "content/docs/dtb-v3-3-c6fe9360.json"
+    },
+    {
+     "path": "docs/dtb-lit.json",
+     "sha256": "839e80aeaf9188c71997a4abc42ae1625c32ba3fda88caa44feffebdc75481c0",
+     "size": 2636,
+     "url": "content/docs/dtb-lit-839e80ae.json"
+    }
+   ]
+  },
+  {
+   "id": "images/dtb",
+   "title": "Рисунки: Основы цифровой трансформации бизнеса",
+   "files": [
+    {
+     "path": "img/dtb-pres1-1.webp",
+     "sha256": "f502d2fa0f85c0b672bbb5cab0722e870fa1a6f173f05e24673d9960db8e8716",
+     "size": 113892,
+     "url": "content/img/dtb-pres1-1-f502d2fa.webp"
+    },
+    {
+     "path": "img/dtb-pres1-10.webp",
+     "sha256": "f791d9ebc3298987e28bde37097e63824e8bc305b13806a6ef1db6a56463cc83",
+     "size": 77492,
+     "url": "content/img/dtb-pres1-10-f791d9eb.webp"
+    },
+    {
+     "path": "img/dtb-pres1-11.webp",
+     "sha256": "76acfb63837121d621d83d72ea085da51be258db783f37752071a1dd9c4c5546",
+     "size": 45828,
+     "url": "content/img/dtb-pres1-11-76acfb63.webp"
+    },
+    {
+     "path": "img/dtb-pres1-12.webp",
+     "sha256": "e16d85b0be0f3b84f92a2a2debd20882c5b10d79e5f8a430a1e106f232781090",
+     "size": 65382,
+     "url": "content/img/dtb-pres1-12-e16d85b0.webp"
+    },
+    {
+     "path": "img/dtb-pres1-13.webp",
+     "sha256": "1d7afdb1b53b42f236a60e85b0eb5811b753aec793d283e106b4b90ee8f967cb",
+     "size": 83104,
+     "url": "content/img/dtb-pres1-13-1d7afdb1.webp"
+    },
+    {
+     "path": "img/dtb-pres1-14.webp",
+     "sha256": "139ec8839d86683dc1eb8d52d718a67998a630c95809c9022549a38f988514d0",
+     "size": 56874,
+     "url": "content/img/dtb-pres1-14-139ec883.webp"
+    },
+    {
+     "path": "img/dtb-pres1-15.webp",
+     "sha256": "ccd1f5952d5ada37fa4d36f83c10a9f34b6ad7c28f8be8a7caf079996c7b7669",
+     "size": 51318,
+     "url": "content/img/dtb-pres1-15-ccd1f595.webp"
+    },
+    {
+     "path": "img/dtb-pres1-16.webp",
+     "sha256": "65b9a11ef4d2bfb0bf735ce974badfa83d8743cf1a563b97120f0f00a3d11a26",
+     "size": 48820,
+     "url": "content/img/dtb-pres1-16-65b9a11e.webp"
+    },
+    {
+     "path": "img/dtb-pres1-17.webp",
+     "sha256": "60f8e9fadc1d649158ec693987f5af05f9f16c623cbccc8dd2e451a7681362e7",
+     "size": 39548,
+     "url": "content/img/dtb-pres1-17-60f8e9fa.webp"
+    },
+    {
+     "path": "img/dtb-pres1-18.webp",
+     "sha256": "369a5b2dabf8108b4f2608d809f64bcf0973ca2d6ba7d1a3777c6e41959f05b4",
+     "size": 73870,
+     "url": "content/img/dtb-pres1-18-369a5b2d.webp"
+    },
+    {
+     "path": "img/dtb-pres1-19.webp",
+     "sha256": "52b4893fbced378d465045041b9335e20c3df997c75d5ab4113c6133ea54ff3f",
+     "size": 49030,
+     "url": "content/img/dtb-pres1-19-52b4893f.webp"
+    },
+    {
+     "path": "img/dtb-pres1-2.webp",
+     "sha256": "3674445ae53c7e2d3b55ad927d6a325c221b1c7197b44017eb7f0d7742554a20",
+     "size": 143978,
+     "url": "content/img/dtb-pres1-2-3674445a.webp"
+    },
+    {
+     "path": "img/dtb-pres1-20.webp",
+     "sha256": "1dd7d8a2305e26c1bce372611eba0ba56b359fcd73a3c79b3d7b6f42f59d1c8d",
+     "size": 45424,
+     "url": "content/img/dtb-pres1-20-1dd7d8a2.webp"
+    },
+    {
+     "path": "img/dtb-pres1-21.webp",
+     "sha256": "8a9199b9319c876a8fcf87c1cb9201e0b62abadc5420285fe6bd055494ba76a9",
+     "size": 62736,
+     "url": "content/img/dtb-pres1-21-8a9199b9.webp"
+    },
+    {
+     "path": "img/dtb-pres1-22.webp",
+     "sha256": "ce7f03cd78cae5f1698e9f8e94eea2725a7cd14f45d481d1163160a813879d10",
+     "size": 58924,
+     "url": "content/img/dtb-pres1-22-ce7f03cd.webp"
+    },
+    {
+     "path": "img/dtb-pres1-23.webp",
+     "sha256": "28f2deae6f138d43837229b6e76584d15210b66a7dc38b71ebdeb62c7243685e",
+     "size": 46262,
+     "url": "content/img/dtb-pres1-23-28f2deae.webp"
+    },
+    {
+     "path": "img/dtb-pres1-24.webp",
+     "sha256": "00bd0a09b5ce61279226823f587068478e38234dd3587af38e3d30c99fadf3c6",
+     "size": 33016,
+     "url": "content/img/dtb-pres1-24-00bd0a09.webp"
+    },
+    {
+     "path": "img/dtb-pres1-25.webp",
+     "sha256": "351bf56d4dd9b6f9b95ec9ca8adbcdc1250a5d61575b02f31549baa0ee56cffb",
+     "size": 80646,
+     "url": "content/img/dtb-pres1-25-351bf56d.webp"
+    },
+    {
+     "path": "img/dtb-pres1-26.webp",
+     "sha256": "4fdbe3e84f402b1ee49a2811a623e4a474bb66eb7c3e8a128c8f8da17a664514",
+     "size": 41904,
+     "url": "content/img/dtb-pres1-26-4fdbe3e8.webp"
+    },
+    {
+     "path": "img/dtb-pres1-27.webp",
+     "sha256": "c6cbe8f5d7ec24619aa7af1c4831d7cc69f9e8aa28910f28d7c1a662df402e50",
+     "size": 22362,
+     "url": "content/img/dtb-pres1-27-c6cbe8f5.webp"
+    },
+    {
+     "path": "img/dtb-pres1-28.webp",
+     "sha256": "ca09192d510332f332927c519576a6519b54b5a90cd8c8c64cab5c68a45870b9",
+     "size": 68516,
+     "url": "content/img/dtb-pres1-28-ca09192d.webp"
+    },
+    {
+     "path": "img/dtb-pres1-29.webp",
+     "sha256": "d4c6396af9f911ea78c35c5f54136586786f961e61a8493c6ff3d6771843bdb0",
+     "size": 17276,
+     "url": "content/img/dtb-pres1-29-d4c6396a.webp"
+    },
+    {
+     "path": "img/dtb-pres1-3.webp",
+     "sha256": "90799dd4d18530aadb0ee9dfec8f1d5c7ad61b6c82cbe34d9c7cbeaca4b98aea",
+     "size": 140284,
+     "url": "content/img/dtb-pres1-3-90799dd4.webp"
+    },
+    {
+     "path": "img/dtb-pres1-4.webp",
+     "sha256": "de00287a40450cd5725140bbe2bbfffd3d28a294d49218ea553a421aa66c3e1f",
+     "size": 40706,
+     "url": "content/img/dtb-pres1-4-de00287a.webp"
+    },
+    {
+     "path": "img/dtb-pres1-5.webp",
+     "sha256": "95145b342ef5865aa1f1588e020c1439edbd803fd65cf5f6025d9bbd2200bac0",
+     "size": 73638,
+     "url": "content/img/dtb-pres1-5-95145b34.webp"
+    },
+    {
+     "path": "img/dtb-pres1-6.webp",
+     "sha256": "8826df3f6537d0ac436b3cbcf643b3102d559261319a2dbbeca3174dede88959",
+     "size": 59902,
+     "url": "content/img/dtb-pres1-6-8826df3f.webp"
+    },
+    {
+     "path": "img/dtb-pres1-7.webp",
+     "sha256": "53aa0ab87745325e8b75959290eaafd1a46f2ded41ef8e891f8efbf5427b8663",
+     "size": 58658,
+     "url": "content/img/dtb-pres1-7-53aa0ab8.webp"
+    },
+    {
+     "path": "img/dtb-pres1-8.webp",
+     "sha256": "42f919302afdccb667791da9406ef07ad2b29099829a264189bf3326c1267f2d",
+     "size": 42544,
+     "url": "content/img/dtb-pres1-8-42f91930.webp"
+    },
+    {
+     "path": "img/dtb-pres1-9.webp",
+     "sha256": "f7657533af754af72cecb703612f85d4c2d1850e0e09f861d1dfeee117552ded",
+     "size": 79308,
+     "url": "content/img/dtb-pres1-9-f7657533.webp"
+    },
+    {
+     "path": "img/dtb-pres2-1.webp",
+     "sha256": "f502d2fa0f85c0b672bbb5cab0722e870fa1a6f173f05e24673d9960db8e8716",
+     "size": 113892,
+     "url": "content/img/dtb-pres2-1-f502d2fa.webp"
+    },
+    {
+     "path": "img/dtb-pres2-10.webp",
+     "sha256": "1e9f71e576b83099ea77483d958911f61e6355b49821ee0d2c61b6b77532b494",
+     "size": 50832,
+     "url": "content/img/dtb-pres2-10-1e9f71e5.webp"
+    },
+    {
+     "path": "img/dtb-pres2-11.webp",
+     "sha256": "130e084d38201331bcdfc8e25b8d5d1eadd70394084c8094d04c3653f4bf8d40",
+     "size": 67306,
+     "url": "content/img/dtb-pres2-11-130e084d.webp"
+    },
+    {
+     "path": "img/dtb-pres2-12.webp",
+     "sha256": "978c23360e5734ef1e598b2d41d90ac8ad959a7fcc505c8834b706d7bb1dbaa9",
+     "size": 41440,
+     "url": "content/img/dtb-pres2-12-978c2336.webp"
+    },
+    {
+     "path": "img/dtb-pres2-13.webp",
+     "sha256": "cb4f301dc94d01e40c57b25b381bad0ffdab38a18d4ee97ea4ee1123b8a6bc07",
+     "size": 68964,
+     "url": "content/img/dtb-pres2-13-cb4f301d.webp"
+    },
+    {
+     "path": "img/dtb-pres2-14.webp",
+     "sha256": "664ec86d7470b120d632c409fc4480b9e9ce46ad6ad8ac30b8c98bb4bb7af6ac",
+     "size": 31756,
+     "url": "content/img/dtb-pres2-14-664ec86d.webp"
+    },
+    {
+     "path": "img/dtb-pres2-15.webp",
+     "sha256": "06498fbbead00033000f717d7bc16c5d811eb8028f0aed99b5d055b4bff69baa",
+     "size": 41674,
+     "url": "content/img/dtb-pres2-15-06498fbb.webp"
+    },
+    {
+     "path": "img/dtb-pres2-16.webp",
+     "sha256": "337e6cbe2ee0337f3ed1185da90015cb038587f614eb9de321f8f9f421ae49d9",
+     "size": 36548,
+     "url": "content/img/dtb-pres2-16-337e6cbe.webp"
+    },
+    {
+     "path": "img/dtb-pres2-17.webp",
+     "sha256": "09c2f2d0391e294384cee03c01a17af6913dd9bb7c1eb3f1f56d9a37f995c7c4",
+     "size": 58168,
+     "url": "content/img/dtb-pres2-17-09c2f2d0.webp"
+    },
+    {
+     "path": "img/dtb-pres2-18.webp",
+     "sha256": "fda9962adac596d6f7581b9e203f3c7387988b63d9be2f6c2d0e3bfc3c0a4948",
+     "size": 55940,
+     "url": "content/img/dtb-pres2-18-fda9962a.webp"
+    },
+    {
+     "path": "img/dtb-pres2-19.webp",
+     "sha256": "1218d26205aba3fa97afa26b84a8fb73574ffd266083731b89eacba1b5ff5718",
+     "size": 63054,
+     "url": "content/img/dtb-pres2-19-1218d262.webp"
+    },
+    {
+     "path": "img/dtb-pres2-2.webp",
+     "sha256": "3674445ae53c7e2d3b55ad927d6a325c221b1c7197b44017eb7f0d7742554a20",
+     "size": 143978,
+     "url": "content/img/dtb-pres2-2-3674445a.webp"
+    },
+    {
+     "path": "img/dtb-pres2-20.webp",
+     "sha256": "3e0ffd06ae3e6516fcf94330d958a81e4b094b31ba21109e734c761543f6037d",
+     "size": 68956,
+     "url": "content/img/dtb-pres2-20-3e0ffd06.webp"
+    },
+    {
+     "path": "img/dtb-pres2-21.webp",
+     "sha256": "bd0837e5d262d4671fbbbefd9d9259c1ce5cb2d5e770ec749da9f3c39ef287e9",
+     "size": 60092,
+     "url": "content/img/dtb-pres2-21-bd0837e5.webp"
+    },
+    {
+     "path": "img/dtb-pres2-22.webp",
+     "sha256": "fcffa29e0a0d4e187b35b4d7c1bfee56dbc9d33846a0778e242c51ba7591b125",
+     "size": 47584,
+     "url": "content/img/dtb-pres2-22-fcffa29e.webp"
+    },
+    {
+     "path": "img/dtb-pres2-23.webp",
+     "sha256": "7d64b4c4078c5b80e472d4eed783cd99f18ea1209b8debc12030f8d339331884",
+     "size": 66592,
+     "url": "content/img/dtb-pres2-23-7d64b4c4.webp"
+    },
+    {
+     "path": "img/dtb-pres2-24.webp",
+     "sha256": "8256b087fc1f09e652ad72e8b43bf8275c06ad8cf8fef8619cdde2a86ee6272b",
+     "size": 46854,
+     "url": "content/img/dtb-pres2-24-8256b087.webp"
+    },
+    {
+     "path": "img/dtb-pres2-25.webp",
+     "sha256": "1dd402e7d959d8922be89c49fe7eca75caf386feb10088f1de341e8ed870ac67",
+     "size": 49778,
+     "url": "content/img/dtb-pres2-25-1dd402e7.webp"
+    },
+    {
+     "path": "img/dtb-pres2-26.webp",
+     "sha256": "2778bdf3cda8583fef6209120f667e5a6001519531a26a88aecc40c4509368cb",
+     "size": 41826,
+     "url": "content/img/dtb-pres2-26-2778bdf3.webp"
+    },
+    {
+     "path": "img/dtb-pres2-27.webp",
+     "sha256": "fbe511a3c4c48a097423c12f9e2c3d7017e78c8e8e4191479f3c1cd9f4aef036",
+     "size": 63140,
+     "url": "content/img/dtb-pres2-27-fbe511a3.webp"
+    },
+    {
+     "path": "img/dtb-pres2-28.webp",
+     "sha256": "9d3fee8cbf3ed21c1260506d48c1ca12626002662f5ce66997b9af3f6724fa74",
+     "size": 60690,
+     "url": "content/img/dtb-pres2-28-9d3fee8c.webp"
+    },
+    {
+     "path": "img/dtb-pres2-29.webp",
+     "sha256": "05c06c1d43cc2754739f5bb97ecb50889097a43b4a0a74e0c273bd68ab922a8b",
+     "size": 51624,
+     "url": "content/img/dtb-pres2-29-05c06c1d.webp"
+    },
+    {
+     "path": "img/dtb-pres2-3.webp",
+     "sha256": "90799dd4d18530aadb0ee9dfec8f1d5c7ad61b6c82cbe34d9c7cbeaca4b98aea",
+     "size": 140284,
+     "url": "content/img/dtb-pres2-3-90799dd4.webp"
+    },
+    {
+     "path": "img/dtb-pres2-30.webp",
+     "sha256": "7b8056ab2ff7fabf71237310fcb4b9d88434b32547b70767fa0b7614486f4700",
+     "size": 44780,
+     "url": "content/img/dtb-pres2-30-7b8056ab.webp"
+    },
+    {
+     "path": "img/dtb-pres2-31.webp",
+     "sha256": "26d1da6c54fe0df2829bd4776b4f2bf4eb1ddde5e2db442ad1b779aa76954e6e",
+     "size": 17230,
+     "url": "content/img/dtb-pres2-31-26d1da6c.webp"
+    },
+    {
+     "path": "img/dtb-pres2-4.webp",
+     "sha256": "de00287a40450cd5725140bbe2bbfffd3d28a294d49218ea553a421aa66c3e1f",
+     "size": 40706,
+     "url": "content/img/dtb-pres2-4-de00287a.webp"
+    },
+    {
+     "path": "img/dtb-pres2-5.webp",
+     "sha256": "1a9acf9275b13ba3295ee83dcdb59d69482e768bd5471de2ec478fb11a83df16",
+     "size": 92702,
+     "url": "content/img/dtb-pres2-5-1a9acf92.webp"
+    },
+    {
+     "path": "img/dtb-pres2-6.webp",
+     "sha256": "71f49498c0ebbdfc3d8f4da490cec0a173bbd3a548a28a34d1d26e468920ed71",
+     "size": 56290,
+     "url": "content/img/dtb-pres2-6-71f49498.webp"
+    },
+    {
+     "path": "img/dtb-pres2-7.webp",
+     "sha256": "7aa57050993bcfb7f607d331e14f4448d274a3d51549486cce353c896a9418d5",
+     "size": 78022,
+     "url": "content/img/dtb-pres2-7-7aa57050.webp"
+    },
+    {
+     "path": "img/dtb-pres2-8.webp",
+     "sha256": "5f56d9bfef07de94c983e71ee03e0584330165acc51204657ccb4ffd0eea3b15",
+     "size": 52002,
+     "url": "content/img/dtb-pres2-8-5f56d9bf.webp"
+    },
+    {
+     "path": "img/dtb-pres2-9.webp",
+     "sha256": "648143b63d0ef62fc7cdf8b36eb2f39ab2fdaeed9a097c181a157d97fc6ff961",
+     "size": 81650,
+     "url": "content/img/dtb-pres2-9-648143b6.webp"
+    },
+    {
+     "path": "img/dtb-pres3-1.webp",
+     "sha256": "f502d2fa0f85c0b672bbb5cab0722e870fa1a6f173f05e24673d9960db8e8716",
+     "size": 113892,
+     "url": "content/img/dtb-pres3-1-f502d2fa.webp"
+    },
+    {
+     "path": "img/dtb-pres3-10.webp",
+     "sha256": "995ec2e870f5ce48332abe30b9baacddad8f546293c42fa08f82bceb0333b995",
+     "size": 63790,
+     "url": "content/img/dtb-pres3-10-995ec2e8.webp"
+    },
+    {
+     "path": "img/dtb-pres3-11.webp",
+     "sha256": "7656c0ccccda00f4018612a7b967223ebd69e140d834b3ac6d17a3ce21020aa5",
+     "size": 62116,
+     "url": "content/img/dtb-pres3-11-7656c0cc.webp"
+    },
+    {
+     "path": "img/dtb-pres3-12.webp",
+     "sha256": "eafead007fc27806d57266fe1065f879d4a4a5e9efcb0d7f7efa860a45916868",
+     "size": 69602,
+     "url": "content/img/dtb-pres3-12-eafead00.webp"
+    },
+    {
+     "path": "img/dtb-pres3-13.webp",
+     "sha256": "08719fd285362fe6408ae04f5b6b2d2b0bbe1c259c817cf97a0c1ad766c34c69",
+     "size": 84676,
+     "url": "content/img/dtb-pres3-13-08719fd2.webp"
+    },
+    {
+     "path": "img/dtb-pres3-14.webp",
+     "sha256": "5a39d95b10e45d1156e41fa6d7620b501bb32dcb83a2b950f0bc2d4ca66afd35",
+     "size": 91750,
+     "url": "content/img/dtb-pres3-14-5a39d95b.webp"
+    },
+    {
+     "path": "img/dtb-pres3-15.webp",
+     "sha256": "0de2a7bac7a420a14475b7e7be47cb4fc59b74612ba8248a313496e5615e6dc2",
+     "size": 68692,
+     "url": "content/img/dtb-pres3-15-0de2a7ba.webp"
+    },
+    {
+     "path": "img/dtb-pres3-16.webp",
+     "sha256": "78c5a9c383df11f36d0f4233044d152d8497d47b78e838f4efef249dd10178f0",
+     "size": 72700,
+     "url": "content/img/dtb-pres3-16-78c5a9c3.webp"
+    },
+    {
+     "path": "img/dtb-pres3-17.webp",
+     "sha256": "593c52a3bdb0319ebe5b555e28ac7b6959696f0358f0be2bf3a58da1aab5f04e",
+     "size": 52790,
+     "url": "content/img/dtb-pres3-17-593c52a3.webp"
+    },
+    {
+     "path": "img/dtb-pres3-18.webp",
+     "sha256": "b59acbccb25dbe9bef73474a6f36c0dabab41305cc19758129754a9bf51fd7f5",
+     "size": 70690,
+     "url": "content/img/dtb-pres3-18-b59acbcc.webp"
+    },
+    {
+     "path": "img/dtb-pres3-19.webp",
+     "sha256": "845951fbd242e2efd2d831c56152d9ec9f45240716e79fed54043ed6cff1f101",
+     "size": 60524,
+     "url": "content/img/dtb-pres3-19-845951fb.webp"
+    },
+    {
+     "path": "img/dtb-pres3-2.webp",
+     "sha256": "3674445ae53c7e2d3b55ad927d6a325c221b1c7197b44017eb7f0d7742554a20",
+     "size": 143978,
+     "url": "content/img/dtb-pres3-2-3674445a.webp"
+    },
+    {
+     "path": "img/dtb-pres3-20.webp",
+     "sha256": "5f7f46d4be994dff3bfff0502c43992df57eb44da971d8fb5176d4f96782a285",
+     "size": 79636,
+     "url": "content/img/dtb-pres3-20-5f7f46d4.webp"
+    },
+    {
+     "path": "img/dtb-pres3-21.webp",
+     "sha256": "5cc06307789858840844f84852061e702f00718fee3ea87b9cf43a7ddfa846ae",
+     "size": 102806,
+     "url": "content/img/dtb-pres3-21-5cc06307.webp"
+    },
+    {
+     "path": "img/dtb-pres3-22.webp",
+     "sha256": "5ce1852a6905e435f91951c7c4f609a37b0d89f77127c84f50e9667a937b5655",
+     "size": 56202,
+     "url": "content/img/dtb-pres3-22-5ce1852a.webp"
+    },
+    {
+     "path": "img/dtb-pres3-23.webp",
+     "sha256": "837b57260dd871cec67f8e91e608d72a22fd636cbd7f659a1ba444203a387d89",
+     "size": 80898,
+     "url": "content/img/dtb-pres3-23-837b5726.webp"
+    },
+    {
+     "path": "img/dtb-pres3-24.webp",
+     "sha256": "5ae8f06d82accfff4d8e7f8257c9486adc7d0a68af3d9824e6c3e18b87e1fb29",
+     "size": 74880,
+     "url": "content/img/dtb-pres3-24-5ae8f06d.webp"
+    },
+    {
+     "path": "img/dtb-pres3-25.webp",
+     "sha256": "3ba3d88419a55b4381eb18657351a221d9d763575e4e8ceef433166add2b5385",
+     "size": 77616,
+     "url": "content/img/dtb-pres3-25-3ba3d884.webp"
+    },
+    {
+     "path": "img/dtb-pres3-26.webp",
+     "sha256": "b55c624524f3c74d2e7c7a8fb0f33ef1f90105987b13ccfbc1edc9af1020ff7a",
+     "size": 51524,
+     "url": "content/img/dtb-pres3-26-b55c6245.webp"
+    },
+    {
+     "path": "img/dtb-pres3-27.webp",
+     "sha256": "9aa7f3500ece542382d87cb3b07ab376a3baf227d2c3599d82432b5eda1c442a",
+     "size": 38678,
+     "url": "content/img/dtb-pres3-27-9aa7f350.webp"
+    },
+    {
+     "path": "img/dtb-pres3-28.webp",
+     "sha256": "0921b7cde08bd49608ea0ad7784cf8b6622e7c688f914e56481a97db30279a7a",
+     "size": 83938,
+     "url": "content/img/dtb-pres3-28-0921b7cd.webp"
+    },
+    {
+     "path": "img/dtb-pres3-29.webp",
+     "sha256": "81cd4d76bcbd4ef0c10513e97635de10fea65bf966a1e2e7c9c3a3b51f99bb42",
+     "size": 84830,
+     "url": "content/img/dtb-pres3-29-81cd4d76.webp"
+    },
+    {
+     "path": "img/dtb-pres3-3.webp",
+     "sha256": "90799dd4d18530aadb0ee9dfec8f1d5c7ad61b6c82cbe34d9c7cbeaca4b98aea",
+     "size": 140284,
+     "url": "content/img/dtb-pres3-3-90799dd4.webp"
+    },
+    {
+     "path": "img/dtb-pres3-30.webp",
+     "sha256": "592f427a7b8701e7d7028e57dee14932bb87a270e099cf7ec846238e898fd935",
+     "size": 83860,
+     "url": "content/img/dtb-pres3-30-592f427a.webp"
+    },
+    {
+     "path": "img/dtb-pres3-31.webp",
+     "sha256": "db69a1529b3d6fc0695c9255ce6ea773a5e742b9f5a58ed63f52f2f7f9ab53fc",
+     "size": 64178,
+     "url": "content/img/dtb-pres3-31-db69a152.webp"
+    },
+    {
+     "path": "img/dtb-pres3-32.webp",
+     "sha256": "20236534a1767f5a59984aa6db31370cfa98731798b8700fb5c6257947e8f8ad",
+     "size": 58614,
+     "url": "content/img/dtb-pres3-32-20236534.webp"
+    },
+    {
+     "path": "img/dtb-pres3-33.webp",
+     "sha256": "7b3e44d21e0af2f41ec556900453d6b0637ea6f7984236f97c359e149b6e8875",
+     "size": 51494,
+     "url": "content/img/dtb-pres3-33-7b3e44d2.webp"
+    },
+    {
+     "path": "img/dtb-pres3-34.webp",
+     "sha256": "ea3ae4174768ec1916705d69d93afbe53a90ebc50305502ffe32a8a87965f621",
+     "size": 73628,
+     "url": "content/img/dtb-pres3-34-ea3ae417.webp"
+    },
+    {
+     "path": "img/dtb-pres3-35.webp",
+     "sha256": "b2a6cf1808f040b2bdf928972877a321aec292d40d2521c0f734a73c210b2de2",
+     "size": 56244,
+     "url": "content/img/dtb-pres3-35-b2a6cf18.webp"
+    },
+    {
+     "path": "img/dtb-pres3-36.webp",
+     "sha256": "19f5c2ac7c3d9c7254eeb2059ff7992329ecce28a1b4f6de2945b3e07f75e68a",
+     "size": 80078,
+     "url": "content/img/dtb-pres3-36-19f5c2ac.webp"
+    },
+    {
+     "path": "img/dtb-pres3-37.webp",
+     "sha256": "3aec4c0176802521bf41066566b7a354aabc1b6efd321d8f83a53e2932cb435f",
+     "size": 55958,
+     "url": "content/img/dtb-pres3-37-3aec4c01.webp"
+    },
+    {
+     "path": "img/dtb-pres3-38.webp",
+     "sha256": "e807fa4310e5da6c1c5e3ec51941a111ea5db2f1cfc7cc703d96c08f2b54007b",
+     "size": 54340,
+     "url": "content/img/dtb-pres3-38-e807fa43.webp"
+    },
+    {
+     "path": "img/dtb-pres3-39.webp",
+     "sha256": "2842965a81627d6cc1dab27497cb6f2d6ddf64ad89e36112dd3a44e6db95eee2",
+     "size": 45752,
+     "url": "content/img/dtb-pres3-39-2842965a.webp"
+    },
+    {
+     "path": "img/dtb-pres3-4.webp",
+     "sha256": "de00287a40450cd5725140bbe2bbfffd3d28a294d49218ea553a421aa66c3e1f",
+     "size": 40706,
+     "url": "content/img/dtb-pres3-4-de00287a.webp"
+    },
+    {
+     "path": "img/dtb-pres3-40.webp",
+     "sha256": "16186c9552169ccbd444d329244ca57c09cf65436509dca46179767d81b87b47",
+     "size": 91708,
+     "url": "content/img/dtb-pres3-40-16186c95.webp"
+    },
+    {
+     "path": "img/dtb-pres3-41.webp",
+     "sha256": "d4c6396af9f911ea78c35c5f54136586786f961e61a8493c6ff3d6771843bdb0",
+     "size": 17276,
+     "url": "content/img/dtb-pres3-41-d4c6396a.webp"
+    },
+    {
+     "path": "img/dtb-pres3-5.webp",
+     "sha256": "75945a70227ea1ba7681aeb902d866f5495509b79f9eb66d1f34060fe7ca8c7e",
+     "size": 98382,
+     "url": "content/img/dtb-pres3-5-75945a70.webp"
+    },
+    {
+     "path": "img/dtb-pres3-6.webp",
+     "sha256": "4e3d9ca12687ee155319087bec9e3836c1848f3ac2293fcf0d4def8ffb6dc0c1",
+     "size": 42582,
+     "url": "content/img/dtb-pres3-6-4e3d9ca1.webp"
+    },
+    {
+     "path": "img/dtb-pres3-7.webp",
+     "sha256": "bc2eec39ee051d458bac0a1abf4aa70a8868e6c570d281980f30bc19198cfcfe",
+     "size": 61004,
+     "url": "content/img/dtb-pres3-7-bc2eec39.webp"
+    },
+    {
+     "path": "img/dtb-pres3-8.webp",
+     "sha256": "cd1c17c341bbdd440cdf205fd080cdb1dfe33d7076a404102cb009bcfd5b9bdb",
+     "size": 67526,
+     "url": "content/img/dtb-pres3-8-cd1c17c3.webp"
+    },
+    {
+     "path": "img/dtb-pres3-9.webp",
+     "sha256": "ef6c34a55f2596c83352545ab8f3ba805f3a23dc99d99e6f0ae03e64afcdca7c",
+     "size": 94088,
+     "url": "content/img/dtb-pres3-9-ef6c34a5.webp"
     }
    ]
   },
