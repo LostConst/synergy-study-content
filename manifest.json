@@ -10,9 +10,9 @@
    "files": [
     {
      "path": "subjects.json",
-     "sha256": "9c64db4f86ec09cdcd34d8b2c2ee5f491bb13d620c9407c7e638ce6ded8e5720",
-     "size": 17063,
-     "url": "content/subjects-9c64db4f.json"
+     "sha256": "6214d21e7719b0fca41f4179cc4bee99fdec7eb5e8595211932ee5e6e5bf240b",
+     "size": 14324,
+     "url": "content/subjects-6214d21e.json"
     }
    ]
   },
@@ -673,42 +673,6 @@
      "sha256": "8a503be3873b4b285e03fa912ba9b2cbb6804e261adbbb04d28ccd3dde3f27d4",
      "size": 4413,
      "url": "content/docs/dtb-pres3-8a503be3.json"
-    },
-    {
-     "path": "docs/dtb-v1.json",
-     "sha256": "bacf82df523be85117a64e42d8e37b14401283ed24f92f42aaee8b8aefddda2d",
-     "size": 119497,
-     "url": "content/docs/dtb-v1-bacf82df.json"
-    },
-    {
-     "path": "docs/dtb-v2-1.json",
-     "sha256": "0d594dfb638ba6daa60d82a1c4dbd02d83d78415ae2dadfbdfc77546eb7b169e",
-     "size": 69170,
-     "url": "content/docs/dtb-v2-1-0d594dfb.json"
-    },
-    {
-     "path": "docs/dtb-v2-2.json",
-     "sha256": "0cc333e09d00aacf5b4ad642b626ec94514ea959dad28a6524c0cfb0043f1848",
-     "size": 46089,
-     "url": "content/docs/dtb-v2-2-0cc333e0.json"
-    },
-    {
-     "path": "docs/dtb-v3-1.json",
-     "sha256": "24d6b525887420bfdc0e5d055c0a453935a3541863bff9e2b89fbe054cb8908a",
-     "size": 37772,
-     "url": "content/docs/dtb-v3-1-24d6b525.json"
-    },
-    {
-     "path": "docs/dtb-v3-2.json",
-     "sha256": "bc81fbb567201395954ab0f3babb9be7dacfd463652ab1e06546e1e21cc85e0e",
-     "size": 15197,
-     "url": "content/docs/dtb-v3-2-bc81fbb5.json"
-    },
-    {
-     "path": "docs/dtb-v3-3.json",
-     "sha256": "c6fe93602393f6709a3ea5ddf14faf99f97110377c28c9e6df6aaa96e40b3b1d",
-     "size": 44466,
-     "url": "content/docs/dtb-v3-3-c6fe9360.json"
     },
     {
      "path": "docs/dtb-lit.json",
