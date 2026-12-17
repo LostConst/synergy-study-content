@@ -1,7 +1,7 @@
 {
  "format": 1,
  "contentVersion": 6,
- "publishedAt": "2026-12-17T23:06:26+03:00",
+ "publishedAt": "2026-12-17T23:13:03+03:00",
  "minAppVersion": 4,
  "sections": [
   {
@@ -1344,10 +1344,10 @@
   }
  ],
  "app": {
-  "versionCode": 8,
-  "versionName": "0.6.2",
-  "url": "https://github.com/LostConst/synergy-study-content/releases/download/app-v0.6.2/ucheba-synergy-0.6.2-release.apk",
-  "sha256": "8497c32053b900f3347521ae4808ff36f148d70c87a2e0098db5ff3aaaf79096",
+  "versionCode": 9,
+  "versionName": "0.6.3",
+  "url": "https://github.com/LostConst/synergy-study-content/releases/download/app-v0.6.3/ucheba-synergy-0.6.3-release.apk",
+  "sha256": "d7265e82d578c2da53d7434d748d826c5ef19511943f7748ccdd6cd2f12bfaf8",
   "size": 56752757,
   "minVersionCode": 1
  }
